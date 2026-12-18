@@ -62,9 +62,7 @@ I enjoy turning ideas into real-world products with clean UI, efficient backend 
 
 **Frontend Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,javascript,react,tailwind](https://skillicons.dev/icons?i=html,css,javascript,react,tailwind)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,javascript,react,tailwind](https://skillicons.dev/icons?i=html,css,javascript,react,tailwind)" /> \</p>
 
 **Backend Development**
 
@@ -72,15 +70,11 @@ I enjoy turning ideas into real-world products with clean UI, efficient backend 
 
 **Databases**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,firebase](https://skillicons.dev/icons?i=mongodb,mysql,firebase)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,firebase](https://skillicons.dev/icons?i=mongodb,mysql,firebase)" /> \</p>
 
 **Programming Languages & Tools**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,javascript,git,github,vscode,postman](https://skillicons.dev/icons?i=java,python,javascript,git,github,vscode,postman)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=java,python,javascript,git,github,vscode,postman](https://skillicons.dev/icons?i=java,python,javascript,git,github,vscode,postman)" /> \</p>
 
 **AI/ML & Other Interests**
 
@@ -126,14 +120,9 @@ I enjoy turning ideas into real-world products with clean UI, efficient backend 
 
 ## \<img src="[https://media.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif](https://media.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif)" width="25"> GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=PadmavathiMuthukumar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=PadmavathiMuthukumar\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Stats"/>
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=PadmavathiMuthukumar&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=PadmavathiMuthukumar\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
-\</p>
+\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=PadmavathiMuthukumar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=PadmavathiMuthukumar\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Stats"/>   \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=PadmavathiMuthukumar&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=PadmavathiMuthukumar\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=PadmavathiMuthukumar&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=PadmavathiMuthukumar\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
-\</p>
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=PadmavathiMuthukumar&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=PadmavathiMuthukumar\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/> \</p>
 
 ---
 
