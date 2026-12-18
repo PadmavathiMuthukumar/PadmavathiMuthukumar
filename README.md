@@ -123,7 +123,7 @@ AI-powered retinal image analysis using deep learning.
 Python | ResNet50 | Flask | React
 </p>
 <p align="center">
-<a href="[YOUR_EYEQ_REPOSITORY_LINK](https://github.com/werquasarcore/EyeQ-DR-G)">View Repository</a>
+<a href="https://github.com/werquasarcore/EyeQ-DR-G">View Repository</a>
 </p>
 </td>
 
@@ -136,7 +136,7 @@ PDF-based semantic search and question-answering system.
 Python | ChromaDB | Embeddings | RAG
 </p>
 <p align="center">
-<a href="YOUR_SEMANTIC_REPOSITORY_LINK">View Repository</a>
+<a href="https://github.com/PadmavathiMuthukumar/DocuMind">View Repository</a>
 </p>
 </td>
 </tr>
@@ -151,22 +151,10 @@ Machine learning-based network intrusion detection.
 Python | XGBoost | PyShark | Dash
 </p>
 <p align="center">
-<a href="YOUR_CIPHEREYE_REPOSITORY_LINK">View Repository</a>
+<a href="https://github.com/PadmavathiMuthukumar/ciphereye">View Repository</a>
 </p>
 </td>
 
-<td width="50%">
-<h3 align="center">YUKTI</h3>
-<p align="center">
-Healthcare-focused intelligent application developed through a collaborative innovation challenge.
-</p>
-<p align="center">
-AI/ML | Python | RAG
-</p>
-<p align="center">
-<a href="YOUR_YUKTI_REPOSITORY_LINK">View Repository</a>
-</p>
-</td>
 </tr>
 </table>
 
@@ -224,7 +212,7 @@ AI/ML | Python | RAG
   <a href="https://github.com/PadmavathiMuthukumar">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/padmavathi-muthukumar/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
