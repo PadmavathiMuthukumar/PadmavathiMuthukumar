@@ -1,4 +1,3 @@
-```markdown
 <!-- Gradient Header -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:36BCF7&height=200&section=header&text=Padmavathi%20Muthukumar&fontSize=38&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%"/>
@@ -239,4 +238,3 @@ AI/ML | Python | RAG
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:36BCF7&height=100&section=footer"/>
 </p>
-```
